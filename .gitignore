@@ -1,0 +1,122 @@
+# ============================================
+# ARQUIVOS SENSÍVEIS - NÃO SUBIR PARA O GITHUB
+# ============================================
+
+# Credenciais e configurações
+.env
+config.ini
+ip_config.py
+ip_config_backup.py
+database.py
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+materiais.db
+
+# ============================================
+# PYTHON
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# PyInstaller
+*.spec
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+.venv/
+
+# ============================================
+# DADOS E BACKUPS
+# ============================================
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+backup_*.csv
+*.backup
+
+# PDFs gerados pelo sistema
+pdfs/
+
+# Dados sensíveis
+tecnicos.csv
+*.csv
+
+# ============================================
+# IDE E EDITORES
+# ============================================
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ============================================
+# SISTEMA OPERACIONAL
+# ============================================
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============================================
+# INSTALADORES E BUILD
+# ============================================
+
+Installer/
+*.exe
+*.msi
+
+# ============================================
+# ALEMBIC (migrações de banco)
+# ============================================
+
+alembic/versions/*.py
+!alembic/versions/.gitkeep
+
+# ============================================
+# ARQUIVOS TEMPORÁRIOS
+# ============================================
+
+*.tmp
+*.temp
+*.bak
+*.old
