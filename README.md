@@ -40,8 +40,8 @@ Sistema desktop desenvolvido em Python para controle completo de estoque, requis
 
 1. **Clone o repositório**
 ```bash
-git clone https://github.com/seu-usuario/controle-materiais-tjrj.git
-cd controle-materiais-tjrj
+git clone https://github.com/matheusmsantos97/Sistema-controle-materiais.git
+cd Sistema-controle-materiais
 ```
 
 2. **Crie e ative o ambiente virtual**
