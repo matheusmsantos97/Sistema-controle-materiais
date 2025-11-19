@@ -1,0 +1,5 @@
+[DATABASE]
+# Configure o IP do servidor do banco de dados
+# Use 'localhost' para conexão local
+# Use o IP da máquina do servidor para conexão em rede
+server_ip = localhost
