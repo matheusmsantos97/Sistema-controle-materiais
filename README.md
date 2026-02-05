@@ -230,8 +230,8 @@ Este projeto foi desenvolvido para uso interno do TJ-RJ.
 
 ## 📧 Contato
 
-Para dúvidas ou sugestões sobre o sistema, entre em contato com o departamento de TI do DETEL.
+Para dúvidas ou sugestões sobre o sistema, entre em contato com o email matheus22mths@gmail.com
 
 ---
 
-**Nota**: Este é um sistema em produção utilizado pelo Tribunal de Justiça do Rio de Janeiro. Qualquer modificação deve ser testada em ambiente de desenvolvimento antes de ser aplicada em produção.
+**Nota**: Este é um sistema em produção utilizado pelo almoxarifado do DETEL do Tribunal de Justiça do Rio de Janeiro. Qualquer modificação deve ser testada em ambiente de desenvolvimento antes de ser aplicada em produção.
