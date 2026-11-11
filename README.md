@@ -225,7 +225,7 @@ Este projeto foi desenvolvido para uso interno do TJ-RJ.
 ## 👨‍💻 Autor
 
 **Matheus** - Técnico de Dados em Telecomunicações - DETEL/TJ-RJ
-- Estudante de Ciência da Computação (5º semestre)
+- Estudante de Ciência da Computação (7º semestre)
 - Desenvolvedor do sistema
 
 ## 📧 Contato
